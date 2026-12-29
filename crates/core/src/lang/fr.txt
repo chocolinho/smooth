@@ -366,6 +366,7 @@ Live = En direct
 Solid = Uni
 Tint = Teinte
 How strongly the glass is coloured = Intensité de la teinte du verre
+Shadows = Ombres
 Typeface = Police
 Name of an installed font; empty for the system one = Nom d'une police installée ; vide pour la police système
 Motion = Animations

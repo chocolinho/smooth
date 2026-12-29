@@ -364,6 +364,7 @@ Live = Live
 Solid = Solido
 Tint = Tinta
 How strongly the glass is coloured = Intensità del colore del vetro
+Shadows = Ombre
 Typeface = Carattere
 Name of an installed font; empty for the system one = Nome di un carattere installato; vuoto per quello di sistema
 Motion = Animazioni

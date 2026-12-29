@@ -365,6 +365,7 @@ Live = Live
 Solid = Einfarbig
 Tint = Tönung
 How strongly the glass is coloured = Stärke der Glastönung
+Shadows = Schatten
 Typeface = Schriftart
 Name of an installed font; empty for the system one = Name einer installierten Schriftart; leer für Systemstandard
 Motion = Bewegung

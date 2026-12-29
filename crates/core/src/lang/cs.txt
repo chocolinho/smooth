@@ -365,6 +365,7 @@ Live = Živé
 Solid = Jednolité
 Tint = Zabarvení
 How strongly the glass is coloured = Intenzita průhlednosti
+Shadows = Stíny
 Typeface = Písmo
 Name of an installed font; empty for the system one = Název nainstalovaného písma; prázdné pole znamená systémové
 Motion = Pohyb

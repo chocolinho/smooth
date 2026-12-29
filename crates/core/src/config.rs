@@ -265,6 +265,7 @@ pub struct Look {
     pub glass: Glass,
     /// 0.3 (clear) – 0.95 (nearly solid).
     pub tint: f32,
+    pub shadows: bool,
     /// `#rrggbb`; empty follows the wallpaper.
     pub accent: String,
     pub font: String,
@@ -675,6 +676,7 @@ impl Default for Look {
             font: String::new(),
             style: MotionStyle::Springy,
             speed: MotionSpeed::Normal,
+            shadows: true,
             marquee: true,
             album_colour: true,
         }
@@ -962,6 +964,8 @@ mod tests {
         c.bar.pins = Some(vec!["a".into()]);
         c.bar.always_show.push("chat".into());
         assert!(!Config::parse("[bar]\nall_screens = false").bar.floating_panels);
+        assert!(Config::parse("[look]\ntint = 0.5").look.shadows);
+        c.look.shadows = false;
         c.bar.floating_panels = true;
         assert!(!c.bar.order.contains(&Island::ShowDesktop));
         c.bar.order.push(Island::ShowDesktop);
